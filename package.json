@@ -1,0 +1,44 @@
+{
+  "name": "nim-react-dropdown",
+  "slug": "nim-react-dropdown",
+  "description": "A customizable and animated dropdown component for React Native",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "react",
+    "react-native",
+    "dropdown",
+    "react-native-dropdown",
+    "react-native-dropdown-picker",
+    "nim-react-dropdown",
+    "nimcloud",
+    "zaynmiraj",
+    "ZaYn Miraj",
+    "dropdown-picker"
+  ],
+  "author": {
+    "name": "ZaYn Miraj",
+    "email": "zayn.miraj@gmail.com",
+    "url": "https://github.com/zaynmiraj"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zaynmiraj/nim-react-dropdown"
+  },
+  "bugs": {
+    "url": "https://github.com/zaynmiraj/nim-react-dropdown/issues"
+  },
+  "homepage": "https://github.com/zaynmiraj/nim-react-dropdown#readme",
+
+  "license": "ISC",
+  "dependencies": {
+    "react-native": "^0.80.2",
+    "react-native-elements": "^3.4.3",
+    "react-native-gesture-handler": "^2.28.0",
+    "react-native-paper": "^5.14.5",
+    "react-native-reanimated": "^4.1.0"
+  }
+}
